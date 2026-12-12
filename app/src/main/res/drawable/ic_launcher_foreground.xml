@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,42 L52,48 L52,80 L24,74 Z" />
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M84,42 L56,48 L56,80 L84,74 Z" />
+    <!-- Book spine -->
+    <path
+        android:fillColor="#C7D2FE"
+        android:pathData="M52,48 L56,48 L56,80 L52,80 Z" />
+    <!-- Rising chart bars on the right page -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M62,64 h5 v12 h-5 z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M69,58 h5 v18 h-5 z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M76,52 h5 v24 h-5 z" />
+</vector>

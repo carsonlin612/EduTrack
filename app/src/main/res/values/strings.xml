@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">EduTrack</string>
+    <string name="app_tagline">Study progress tracker</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_history">History</string>
+    <string name="title_subjects">Subjects</string>
+    <string name="title_stats">Progress</string>
+</resources>
