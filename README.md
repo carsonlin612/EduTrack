@@ -281,3 +281,11 @@ app/src/main/java/com/edutrack/app/
 - 支持学习数据的导出和导入（CSV / JSON）。
 - 学习提醒和桌面小组件。
 - 自动化单元测试与 UI 测试。
+
+---
+
+## License / 许可证
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+本项目基于 MIT 许可证开源，详见 [LICENSE](LICENSE)。
